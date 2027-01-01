@@ -1,0 +1,18 @@
+# Secrets and local runtime data
+.env
+server/.env
+data/
+server/data/
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+.gradle/
+build/
+local.properties
+
+# Local secrets
+server/config.local.json
+.env
+.env.*

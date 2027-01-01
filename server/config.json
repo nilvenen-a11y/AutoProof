@@ -1,0 +1,16 @@
+{
+  "avc_base_url": "https://api.avtovincod.ru",
+  "avc_token": "",
+  "contacts_db": "/app/data/contacts.db",
+  "contacts_encryption_key": "",
+  "contacts_hash_key": "",
+  "telegram_bot_token": "",
+  "telegram_bot_username": "",
+  "telegram_webhook_secret": "",
+  "whatsapp_verify_token": "",
+  "whatsapp_app_secret": "",
+  "whatsapp_access_token": "",
+  "whatsapp_phone_number_id": "",
+  "whatsapp_public_number": "",
+  "whatsapp_graph_version": "v23.0"
+}
